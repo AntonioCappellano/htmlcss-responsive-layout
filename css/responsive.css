@@ -38,4 +38,12 @@ main {
 	background-color: #fff;
 }
 
+.ads {
+    display: block;
+}
+
+.presentation img {
+    float: left;
+}
+
 }    
