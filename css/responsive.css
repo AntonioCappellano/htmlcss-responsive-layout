@@ -26,4 +26,16 @@ main {
     flex-wrap: wrap;
 
 }
+
+.social-networks > .btn {
+    border: 0;
+	font-size: 14px;
+	font-weight: bold;
+	padding: 10px 50px;
+	border-radius: 20px;
+	cursor: pointer;
+	text-transform: uppercase;
+	background-color: #fff;
+}
+
 }    
